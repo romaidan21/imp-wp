@@ -2,7 +2,7 @@
 $items = $args['items'] ?? [];
 if (empty($items)) return;
 ?>
-<section class="mission">
+<section class="mission" id="mission">
   <div class="container">
     <div class="section-heading centered" data-fade='up'>
       <h2 class="title font-48"><?php echo esc_html($args['title'] ?? ''); ?></h2>

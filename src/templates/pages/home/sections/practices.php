@@ -1,4 +1,5 @@
 <?php
+$eyebrow = $args['eyebrow'] ?? '';
 $title = $args['title'] ?? '';
 $items = $args['items'] ?? [];
 $button = $args['button'] ?? null;
@@ -10,10 +11,17 @@ if (empty($items)) return;
 
 <section class="practices">
   <div class="container">
-    <?php if ($title): ?>
-      <div class="section-heading centered" data-fade='up'>
-        <h2 class="title font-48"><?php echo $title ?></h2>
-        <div class="divider"></div>
+    <?php if ($eyebrow || $title): ?>
+      <div class="section-heading" data-fade='up'>
+        <?php if ($eyebrow): ?>
+          <div class="eyebrow">
+            <div class="divider"></div>
+            <p><?php echo esc_html($eyebrow); ?></p>
+          </div>
+        <?php endif; ?>
+        <?php if ($title): ?>
+          <h2 class="title font-48"><?php echo wp_kses($title, ['br' => []]); ?></h2>
+        <?php endif; ?>
       </div>
     <?php endif; ?>
 

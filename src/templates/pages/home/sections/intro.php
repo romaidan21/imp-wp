@@ -1,4 +1,6 @@
 <?php
+$eyebrow = $args['eyebrow'] ?? '';
+$description = $args['description'] ?? '';
 $title = $args['title'] ?? '';
 $supertitle = $args['supertitle'] ?? '';
 $button = $args['button'] ?? null;
@@ -14,16 +16,16 @@ $button_2 = $args['button_2'] ?? null;
     <div class="overlay"></div>
   </div>
 
-  <div class="container " data-stagger='fadeup'>
-    <div class="main-logo" data-home-logo></div>
-    <?php if ($title): ?>
-      <div class="font-72"><?php echo $title ?></div>
+  <div class="container" data-stagger='fadeup'>
+    <!-- <div class="main-logo" data-home-logo></div> -->
+    <?php if ($eyebrow): ?>
+      <p class="eyebrow" data-item><?php echo esc_html($eyebrow); ?></p>
     <?php endif; ?>
-    <?php if ($supertitle): ?>
-      <div data-item>
-        <p class="subtitle font-24"><?php echo $supertitle; ?></p>
-
-      </div>
+    <?php if ($title): ?>
+      <h1 class="font-72" ><?php echo $title ?></h1>
+    <?php endif; ?>
+    <?php if ($description): ?>
+      <p class="subtitle" data-item><?php echo esc_html($description); ?></p>
     <?php endif; ?>
     <div class="actions" data-item>
 
@@ -34,5 +36,8 @@ $button_2 = $args['button_2'] ?? null;
         <a href="<?php echo $button_2['url'] ?>" class="cta stroke"><?php echo $button_2['title'] ?></a>
       <?php endif; ?>
     </div>
+    <?php if ($supertitle): ?>
+      <p class="consultation-note " data-item><?php echo esc_html($supertitle); ?></p>
+    <?php endif; ?>
   </div>
 </section>

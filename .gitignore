@@ -12,6 +12,8 @@ node_modules/
 # DB migrations
 .migrations/
 
+html
+
 # ENV
 .env
 .env.*

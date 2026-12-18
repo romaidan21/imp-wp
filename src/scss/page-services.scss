@@ -5,12 +5,24 @@
 
   .grid {
     --cols: 3;
+
+    [data-item] {
+      display: flex;
+    }
+
+    > [data-item]:last-child:nth-child(3n + 4) {
+      grid-column: 1 / -1;
+
+      > .card-service {
+        width: 100%;
+      }
+    }
   }
 
-  .card-service {
-    text-align: left;
-    align-items: flex-start;
-  }
+  // .card-service {
+  //   text-align: left;
+  //   align-items: flex-start;
+  // }
 
   @include mq-max-768 {
     .grid {

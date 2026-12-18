@@ -1,34 +1,5 @@
 @use "utils" as *;
-
-.founder {
-  &__layout {
-    display: grid;
-    align-items: center;
-    gap: min-max(24, 72);
-
-    @include mq-min-769 {
-      grid-template-columns: 2fr 3fr;
-    }
-  }
-
-  &__thumb {
-    display: flex;
-    border-radius: min-max(8, 16);
-    box-shadow: var(--shadow-lg);
-  }
-
-  &__role {
-    margin-top: 0.5rem;
-    color: var(--color-accent);
-    font-size: min-max(12, 14);
-  }
-
-  .content {
-    color: var(--color-muted-foreground);
-    line-height: 170%;
-    margin-top: 2em;
-  }
-}
+@use "sections/founder";
 
 .mission {
   background: rgba(242, 246, 250, 0.74);

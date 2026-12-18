@@ -82,7 +82,11 @@ function disable_wpautop_for_acf_wysiwyg($value, $post_id, $field)
     $value = strip_tags($value, ['ul', 'li', 'br']);
   }
   if ($toolbar == 'bamboo_sup_sub') {
-    $value = strip_tags($value, ['sup', 'sub', 'br']);
+    $tags = ['sup', 'sub', 'mark', 'br'];
+    if (($field['key'] ?? '') === 'field_695525281e73d') { // Home intro title
+      $tags[] = 'strong';
+    }
+    $value = strip_tags($value, $tags);
   }
   if ($toolbar == 'bamboo_bold') {
     $value = strip_tags($value, ['strong', 'b', 'br']);

@@ -1,6 +1,6 @@
 <?php
 
 renderSection('>hero');
-renderSection('founder', $args['founder-section']);
+renderSection('>founder');
 renderSection('mission-values', $args['mission-section']);
 renderSection('principles', $args['principles-section']);
