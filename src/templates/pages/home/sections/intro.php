@@ -25,7 +25,7 @@ $button_2 = $args['button_2'] ?? null;
       <h1 class="font-72" ><?php echo $title ?></h1>
     <?php endif; ?>
     <?php if ($description): ?>
-      <p class="subtitle" data-item><?php echo esc_html($description); ?></p>
+      <p class="subtitle" data-item><?php echo $description; ?></p>
     <?php endif; ?>
     <div class="actions" data-item>
 

@@ -20,18 +20,14 @@ const concurrency = cpus().length;
 
 // Connect to SSH with automatic compression tool detection
 export async function sshConnect(env, cb, options = {}) {
-  const { SSH_HOST, SSH_PORT, SSH_USERNAME, SSH_KEYNAME, SSH_PASS } =
+  const { SSH_HOST, SSH_PORT, SSH_USERNAME, SSH_KEYPATH, SSH_PASS } =
     getEnv(env);
   const conn = new Client();
   const connectConfig = {
     host: SSH_HOST,
     port: SSH_PORT,
     username: SSH_USERNAME,
-    privateKey: SSH_KEYNAME
-      ? fs.readFileSync(
-          path.resolve(process.env.USERPROFILE, ".ssh", SSH_KEYNAME)
-        )
-      : undefined,
+    privateKey: SSH_KEYPATH ? fs.readFileSync(SSH_KEYPATH) : undefined,
     password: SSH_PASS,
     compress: true,
     readyTimeout: 60000,

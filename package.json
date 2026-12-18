@@ -66,6 +66,7 @@
     "@rspack/core": "^1.6.7",
     "basic-ftp": "^5.0.5",
     "browserslist": "^4.28.1",
+    "chrome-launcher": "^1.2.0",
     "cli-color": "^2.0.4",
     "del": "^8.0.1",
     "fast-glob": "^3.3.2",

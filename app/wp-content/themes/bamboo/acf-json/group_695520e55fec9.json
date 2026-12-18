@@ -111,9 +111,9 @@
                             "default_value": "",
                             "maxlength": "",
                             "allow_in_bindings": 0,
-                            "placeholder": "",
                             "rows": 3,
-                            "new_lines": ""
+                            "placeholder": "",
+                            "new_lines": "br"
                         },
                         {
                             "key": "field_695522ae1e73c",
@@ -885,5 +885,5 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "",
-    "modified": 1797610238
+    "modified": 1797611697
 }

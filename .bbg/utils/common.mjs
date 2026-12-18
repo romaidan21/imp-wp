@@ -110,7 +110,7 @@ export function getEnv(env) {
 
   creds.sudo = creds.SSH_SUDO ? "sudo " : "";
   creds.SSH_KEYPATH = creds.SSH_KEYNAME
-    ? path.resolve(process.env.USERPROFILE, ".ssh", creds.SSH_KEYNAME)
+    ? path.resolve(os.homedir(), ".ssh", creds.SSH_KEYNAME)
     : null;
 
   // Auto-validate SSH_PATH to prevent root directory deployments
